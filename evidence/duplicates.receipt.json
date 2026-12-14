@@ -1,0 +1,130 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "b48eeaffdd20c77f2c8c4d0205081703568e5abae22adb42b3ee6564ad4aec9d",
+    "stateRoot": "sha256-75ee8a91f62d36f9efd0b7a64848b86761c0ff33d26a2bcd623ccb334dca47a3"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": {
+    "caller": true
+  },
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_f661dc74beee4a24aba91e65",
+    "createdAt": "2026-12-11T21:10:37.897Z",
+    "imageId": "skills",
+    "byteSha256": "b48eeaffdd20c77f2c8c4d0205081703568e5abae22adb42b3ee6564ad4aec9d",
+    "stateRoot": "sha256-75ee8a91f62d36f9efd0b7a64848b86761c0ff33d26a2bcd623ccb334dca47a3",
+    "query": "join cardinality duplicates",
+    "match": "partial",
+    "hitCount": 3,
+    "durationMs": 13,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-75ee8a91f62d36f9efd0b7a64848b86761c0ff33d26a2bcd623ccb334dca47a3",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 8,
+        "textQuery": {
+          "mode": "partial",
+          "terms": [
+            {
+              "text": "join",
+              "phrase": false
+            },
+            {
+              "text": "cardinality",
+              "phrase": false
+            },
+            {
+              "text": "duplicates",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-c8f4275e88d1a6016968ec9023f4389a2418e1b0afe06adbba475faf7ee1147e",
+      "hits": [
+        {
+          "objectId": "sha256-72e80ffc276c85a1402b9708efc10137e69912617a0b5d42d7c41574c4894bcf",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-360ead99a6984cbab6a30bb3ecc9160f4b27daba9208f4cd9205f6a6e1c7febb",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-866c1eca86415c3fef05a58c2410b0eae280d97061f1f2e77d00e20eb80748d0",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-c49151422b2325c664505badf342f2791916f2e948a95fa866779f19d46bea3b"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-75ee8a91f62d36f9efd0b7a64848b86761c0ff33d26a2bcd623ccb334dca47a3",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-c8f4275e88d1a6016968ec9023f4389a2418e1b0afe06adbba475faf7ee1147e",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-72e80ffc276c85a1402b9708efc10137e69912617a0b5d42d7c41574c4894bcf",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-360ead99a6984cbab6a30bb3ecc9160f4b27daba9208f4cd9205f6a6e1c7febb",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-866c1eca86415c3fef05a58c2410b0eae280d97061f1f2e77d00e20eb80748d0",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-9e99c3347a4b93a43292c0ea6f610a0d9f9d49f6eb2a7e1c5a7ef6e7b2ecabda"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-72e80ffc276c85a1402b9708efc10137e69912617a0b5d42d7c41574c4894bcf",
+        "start": 0,
+        "end": 544
+      },
+      {
+        "objectId": "sha256-360ead99a6984cbab6a30bb3ecc9160f4b27daba9208f4cd9205f6a6e1c7febb",
+        "start": 0,
+        "end": 172
+      },
+      {
+        "objectId": "sha256-866c1eca86415c3fef05a58c2410b0eae280d97061f1f2e77d00e20eb80748d0",
+        "start": 0,
+        "end": 565
+      }
+    ]
+  }
+}
